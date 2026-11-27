@@ -14,14 +14,13 @@
 
 | Project | What it does | Tools |
 |---|---|---|
-| [NHS Emergency Department Demand Forecasting](https://github.com/hvs-sky-07/nhs-ed-demand-forecasting) | Forecasts monthly Type 1 A&E attendances for 119 NHS acute trusts, 1, 3 and 6 months ahead. About 29% lower error than a seasonal-naive benchmark (MASE 0.712). | R, Python |
-| [Airline Recommendation Prediction](https://github.com/hvs-sky-07/airline-recommendation-text-analytics) | Predicts customer recommendation from 23,171 reviews using ratings and text analytics. F1 0.930, ROC-AUC 0.984. | Python |
-| [Medical Device Adverse Event Prediction](https://github.com/hvs-sky-07/medical-device-adverse-event-prediction) | Risk-screening model for 60,000 FDA MAUDE reports. AUC 0.834, 79% sensitivity at a safety-led threshold. | R |
-| [Hospital Endoscopy Capacity Optimisation](https://github.com/hvs-sky-07/endoscopy-capacity-optimisation) | Mixed-integer linear programme scheduling 10 rooms over 26 weeks. Minimum-cost plan of £2.27m, optimal within 0.009%. | R, HiGHS |
-| [Airbnb Hedonic Pricing](https://github.com/hvs-sky-07/airbnb-hedonic-pricing) | Identifies price drivers across 5,430 listings in Geneva, Zurich and Rotterdam. Adjusted R² 0.397. | R |
-| [Premium Private-Label Coffee Strategy](https://github.com/hvs-sky-07/premium-coffee-segmentation-conjoint) | RFM and k-means segmentation, conjoint analysis and PCA mapping for a UK grocery launch. | R, Power BI |
-| [US Cities Segmentation and Positioning](https://github.com/hvs-sky-07/us-cities-segmentation-conjoint) | Clusters 49 cities into four segments, then designs and positions a product with conjoint and PCA. | R, Power BI |
-| [Employee Attrition Prediction](https://github.com/hvs-sky-07/employee-attrition-knime-tableau) | Predicts employees at risk of leaving and reports turnover drivers in a Tableau dashboard. | KNIME, Tableau |
+| [NHS Emergency Department Demand Forecasting](https://github.com/hvs-sky-07/NHS-A-D-Demand-Forecasting) | Forecasts monthly Type 1 A&E attendances for 119 NHS acute trusts, 1, 3 and 6 months ahead. About 29% lower error than a seasonal-naive benchmark (MASE 0.712). | R |
+| [Airline Recommendation Prediction](https://github.com/hvs-sky-07/Airline-Recommendation-Text-Analytics) | Predicts customer recommendation from 23,171 reviews using ratings and text analytics. F1 0.930, ROC-AUC 0.984. | Python |
+| [Medical Device Adverse Event Prediction](https://github.com/hvs-sky-07/Medical-Device-Adverse-Event-Prediction) | Risk-screening model for 60,000 FDA MAUDE reports. AUC 0.834, 79% sensitivity at a safety-led threshold. | R |
+| [Hospital Endoscopy Capacity Optimisation](https://github.com/hvs-sky-07/Endoscopy-Capacity-Optimisation) | Mixed-integer linear programme scheduling 10 rooms over 26 weeks. Minimum-cost plan of £2.27m, optimal within 0.009%. | R, HiGHS |
+| [Airbnb Hedonic Pricing](https://github.com/hvs-sky-07/Airbnb-Hedonic-Pricing) | Identifies price drivers across 5,430 listings in Geneva, Zurich and Rotterdam. Adjusted R² 0.397. | R |
+| [Premium Private-Label Coffee Strategy](https://github.com/hvs-sky-07/Premium-Coffee-Segmentation-Conjoint) | RFM and k-means segmentation, conjoint analysis and PCA mapping for a UK grocery launch. | R, Power BI |
+| [US Cities Segmentation and Positioning](https://github.com/hvs-sky-07/US-Cities-Segmentation-Conjoint) | Clusters 49 cities into four segments, then designs and positions a product with conjoint and PCA. | R, Power BI |
 
 ## Tools
 
